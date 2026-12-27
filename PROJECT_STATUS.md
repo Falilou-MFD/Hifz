@@ -140,6 +140,8 @@ Dernière mise à jour : 2026-11-13
 
 - 2026-11-13 : (A2b) — catalogue 114 sourates généré (`app/assets/catalog/surahs.json` : arabe Tanzil, translit/EN AlQuranCloud, FR Quran.com, wolof local, compteurs Hafs 6236/Warsh 6214, type de révélation), snapshots + SHA-256 (`data/catalog/`), outil `tool/build_surah_catalog.dart`, chargement `SurahCatalog` et affichage dans la bibliothèque. **Vérifié** : `flutter analyze` propre ; `flutter test` **30/30**.
 
+- 2026-12-27 : mise sous Git du projet (dépôt initialisé à la racine, branche `main`) et premier envoi vers `https://github.com/Falilou-MFD/Hifz.git` (163 fichiers : docs, corpus texte/JSON, app Flutter, outils). Artefacts de build ignorés (`.dart_tool`, `build`, `ephemeral`, etc.) ; aucun audio. Aucun changement de code applicatif.
+
 ## Prochaine étape
 1. Valider l'échantillon de translittération (`docs/echantillons/transliteration_tanzil_echantillon.md`) et les points « À vérifier » ; puis lancer `dart run tool/convert_transliteration.dart --all` et brancher l'asset.
 2. (A3c) plafonds S/F explicites + migration Drift pour `repeatedS2`/`repeatedF2` (flags `repeatedS1`/`repeatedF1`/`repeatedF3` à ajouter pour « répété »).
